@@ -1,0 +1,40 @@
+.calender {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 8px;
+}
+
+.date {
+  margin: 0;
+  padding: 0;
+}
+
+.date-button {
+  background: #f0f0f0;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s, border 0.2s;
+}
+
+.date-button.selected,
+.date-button:focus {
+  background: #ffe082;
+  border: 2px solid #ff9800;
+  outline: none;
+}
+
+.date p {
+  margin: 4px 0 0 0;
+  font-size: 0.95rem;
+  color: #333;
+  background: #fffde7;
+  border-radius: 4px;
+  padding: 4px 8px;
+  border: 1px solid #ffe082;
+}
